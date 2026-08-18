@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamborine Mountain Coffee Plantation — brunch on a working coffee estate</title>
+<meta name="description" content="Brunch on a working coffee estate, Friday to Monday. Coffee grown, picked and roasted on site, fifty metres from your table. Forty minutes up the range from the Gold Coast.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mist:#E9EDE6;
+  --paper:#F8F9F6;
+  --canopy:#16241C;
+  --canopy-2:#1E3226;
+  --leaf:#3F5741;
+  --jade:#9CAE8B;
+  --jade-pale:#D6DECC;
+  --cherry:#A32F2B;
+  --cherry-hot:#C4443A;
+  --espresso:#3A2A1E;
+  --muted:#5E6B5C;
+  --on-dark:#E9EDE6;
+  --on-dark-muted:#A6B4A3;
+  --serif:"Instrument Serif",Georgia,serif;
+  --sans:"Karla",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --rail:34px;
+  --gut:clamp(1.25rem,5vw,4.5rem);
+  --maxw:1240px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--mist);color:var(--canopy);
+  font-family:var(--sans);font-size:17px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{margin:0;font-weight:400;font-family:var(--serif);letter-spacing:-.015em;line-height:1.02}
+p{margin:0}
+:focus-visible{outline:2px solid var(--cherry);outline-offset:3px;border-radius:2px}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+.d-xl{font-size:clamp(2.9rem,7.2vw,6rem)}
+.d-l{font-size:clamp(2rem,4.2vw,3.35rem);line-height:1.06}
+.d-m{font-size:clamp(1.55rem,2.9vw,2.25rem);line-height:1.12}
+.lede{font-size:clamp(1.05rem,1.5vw,1.26rem);line-height:1.62;color:var(--leaf);max-width:56ch}
+.eyebrow{
+  font-size:.71rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--cherry);margin:0 0 1.1rem;display:flex;align-items:center;gap:.7rem;
+}
+.eyebrow::before{content:"";width:24px;height:1px;background:var(--cherry);flex:none}
+.eyebrow.on-dark{color:var(--jade)}
+.eyebrow.on-dark::before{background:var(--jade)}
+.small{font-size:.86rem;line-height:1.55;color:var(--muted)}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  padding:1rem 1.9rem;border-radius:999px;border:1px solid transparent;
+  font-size:.92rem;font-weight:600;letter-spacing:.03em;text-decoration:none;
+  transition:background .25s,color .25s,border-color .25s,transform .25s;
+}
+.btn-primary{background:var(--cherry);color:#fff}
+.btn-primary:hover{background:var(--cherry-hot);transform:translateY(-2px)}
+.btn-ghost{border-color:currentColor;background:transparent}
+.btn-ghost:hover{background:var(--canopy);color:var(--mist);border-color:var(--canopy);transform:translateY(-2px)}
+.btn-ghost.on-dark:hover{background:var(--mist);color:var(--canopy);border-color:var(--mist)}
+
+/* ---------- signature: the cherry-to-bean rail ---------- */
+#rail{position:fixed;left:var(--rail);top:0;bottom:0;width:3px;z-index:40;pointer-events:none}
+#rail .track{position:absolute;inset:0;background:rgba(22,36,28,.11)}
+#rail .fill{position:absolute;left:0;top:0;width:3px;height:0;overflow:hidden}
+#rail .fill span{
+  position:absolute;left:0;top:0;width:3px;height:100vh;
+  background:linear-gradient(to bottom,var(--cherry) 0%,var(--cherry) 12%,#B4694A 30%,var(--jade) 52%,#6E6244 72%,var(--espresso) 92%,var(--espresso) 100%);
+}
+#rail .tip{position:absolute;left:-3.5px;width:10px;height:10px;border-radius:50%;background:var(--cherry);top:0;transition:background .5s linear}
+#rail .cap{
+  position:absolute;left:14px;top:0;font-size:.6rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--muted);white-space:nowrap;transform:translateY(-.5em);opacity:.9;
+}
+#railbar{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;display:none}
+#railbar i{display:block;height:3px;width:0;background:linear-gradient(to right,var(--cherry),#B4694A,var(--jade),var(--espresso))}
+
+/* ---------- nav ---------- */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.9rem var(--gut);transition:background .35s,padding .35s,box-shadow .35s;
+}
+.nav.solid{background:var(--mist);box-shadow:0 1px 0 rgba(22,36,28,.1);padding-top:.7rem;padding-bottom:.7rem}
+.nav.solid .brand,.nav.solid .nav-links a{color:var(--canopy)}
+.brand{font-family:var(--serif);font-size:1.12rem;line-height:1.15;text-decoration:none;letter-spacing:-.01em;color:var(--mist)}
+.brand b{display:block;font-weight:400;font-size:.6rem;font-family:var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--jade);margin-top:.12rem}
+.nav.solid .brand b{color:var(--cherry)}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-size:.88rem;font-weight:500;position:relative;padding:.2rem 0;color:var(--mist)}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--cherry);transition:width .3s}
+.nav-links a:hover::after{width:100%}
+.nav .btn{padding:.6rem 1.3rem;font-size:.82rem}
+@media(max-width:960px){.nav-links{display:none}}
+
+/* ---------- hero: watermark ---------- */
+.hero{
+  position:relative;background:var(--canopy);color:var(--on-dark);overflow:hidden;
+  min-height:min(84vh,760px);display:flex;align-items:center;
+  padding:5.5rem 0 3.2rem;
+}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img,.hero-bg video{
+  width:100%;height:100%;object-fit:cover;
+  opacity:.44;mix-blend-mode:luminosity;
+}
+.hero-bg video{position:absolute;inset:0}
+.hero-bg::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(100deg,rgba(22,36,28,.9) 0%,rgba(22,36,28,.62) 42%,rgba(22,36,28,.34) 100%),
+             linear-gradient(to top,rgba(22,36,28,.85),transparent 38%);
+}
+.hero-inner{position:relative;z-index:1;width:100%}
+.hero h1{margin:.2rem 0 1.35rem;color:var(--on-dark);max-width:17ch}
+.hero h1 em{font-style:italic;color:var(--jade)}
+.hero .lede{color:#CBD5C6;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.9rem 0 1rem}
+.hero-note{font-size:.83rem;color:var(--on-dark-muted);display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.hero-note b{color:var(--jade);font-weight:600}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--cherry);flex:none;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+@media(max-width:860px){.hero{min-height:0;padding:5.2rem 0 2.6rem}.hero h1{max-width:none}}
+
+/* ---------- ticker: one line ---------- */
+.ticker{background:var(--espresso);color:var(--mist);padding:.8rem 0}
+.ticker .wrap{
+  display:block;white-space:nowrap;overflow-x:auto;overflow-y:hidden;
+  font-size:clamp(.66rem,1.05vw,.76rem);letter-spacing:.12em;text-transform:uppercase;
+  scrollbar-width:none;-ms-overflow-style:none;
+}
+.ticker .wrap::-webkit-scrollbar{display:none}
+.ticker b{color:var(--jade);font-weight:600}
+.ticker .sep{color:#7A6A58;padding:0 .85rem}
+
+/* ---------- generic section ---------- */
+.sec{padding:clamp(4.2rem,8.5vw,7.5rem) 0}
+.sec-paper{background:var(--paper)}
+.sec-canopy{background:var(--canopy);color:var(--on-dark)}
+.sec-canopy .lede{color:var(--on-dark-muted)}
+.sec-canopy h2{color:var(--on-dark)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.split.top{align-items:start}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+
+/* ---------- agitate ---------- */
+.agitate{max-width:62rem}
+.agitate h2{margin-bottom:1.5rem}
+.agitate .col2{columns:2;column-gap:3.2rem;margin-top:1.4rem;color:var(--leaf);font-size:1.02rem}
+.agitate .col2 p+p{margin-top:1rem}
+@media(max-width:760px){.agitate .col2{columns:1}}
+.pullquote{
+  font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.25;
+  border-left:2px solid var(--cherry);padding-left:1.6rem;margin:2.6rem 0 0;max-width:36ch;
+}
+
+/* ---------- brunch ---------- */
+.brunch-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--jade-pale)}
+.brunch-img img{width:100%;height:100%;object-fit:cover}
+.stamp{
+  position:absolute;right:-1px;top:-1px;background:var(--cherry);color:#fff;
+  padding:.8rem 1.05rem;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;line-height:1.4;text-align:right;
+}
+.incl{list-style:none;margin:2rem 0 0;padding:0;border-top:1px solid rgba(22,36,28,.14)}
+.incl li{padding:1rem 0 1rem 2.1rem;border-bottom:1px solid rgba(22,36,28,.14);position:relative;font-size:1rem}
+.incl li::before{
+  content:"";position:absolute;left:0;top:1.55rem;width:9px;height:9px;border-radius:50% 50% 50% 0;
+  background:var(--cherry);transform:rotate(-45deg);
+}
+.incl b{font-weight:600}
+
+/* ---------- booking module ---------- */
+.book{background:var(--paper);border:1px solid rgba(22,36,28,.14);padding:clamp(1.5rem,3vw,2rem);margin-top:1.5rem}
+.book h3{font-size:1.45rem;margin-bottom:.35rem}
+.book .fields{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin:1.3rem 0 1rem}
+.book label{display:block;font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem;font-weight:600}
+.book select,.book input{
+  width:100%;padding:.78rem .8rem;font:inherit;font-size:.94rem;
+  border:1px solid rgba(22,36,28,.22);background:#fff;color:var(--canopy);border-radius:2px;
+}
+.book .btn{width:100%}
+.book .err{color:var(--cherry);font-size:.83rem;margin-top:.7rem;display:none}
+.book .err.show{display:block}
+@media(max-width:560px){.book .fields{grid-template-columns:1fr}}
+
+/* ---------- video block ---------- */
+.vid{position:relative;aspect-ratio:16/9;background:var(--canopy-2);overflow:hidden;cursor:pointer}
+.vid img{width:100%;height:100%;object-fit:cover;opacity:.72;transition:opacity .4s,transform .8s}
+.vid:hover img{opacity:.85;transform:scale(1.03)}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;color:var(--mist);text-align:center;padding:1rem}
+.play .ring{width:74px;height:74px;border-radius:50%;border:1px solid var(--mist);display:flex;align-items:center;justify-content:center;transition:background .3s,color .3s}
+.vid:hover .ring{background:var(--mist);color:var(--canopy)}
+.play .lbl{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+.tri{width:0;height:0;border-left:13px solid currentColor;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+
+/* ---------- three ways ---------- */
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(22,36,28,.14);margin-top:3rem;border:1px solid rgba(22,36,28,.14)}
+.way{background:var(--mist);padding:clamp(1.6rem,3vw,2.4rem);display:flex;flex-direction:column}
+.way.feat{background:var(--canopy);color:var(--on-dark)}
+.way.feat h3,.way.feat .price{color:var(--on-dark)}
+.way.feat .way-sub{color:var(--jade)}
+.way-sub{font-size:.7rem;letter-spacing:.17em;text-transform:uppercase;color:var(--cherry);font-weight:600;margin-bottom:1.1rem}
+.way h3{font-size:1.65rem;margin-bottom:.7rem}
+.way p{font-size:.95rem;color:var(--leaf);flex:1}
+.way.feat p{color:var(--on-dark-muted)}
+.way .price{font-family:var(--serif);font-size:1.1rem;margin:1.4rem 0 1.1rem;padding-top:1.1rem;border-top:1px solid rgba(22,36,28,.16)}
+.way.feat .price{border-top-color:rgba(233,237,230,.25)}
+.way .go{font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid var(--cherry);padding-bottom:2px;align-self:flex-start;transition:color .25s}
+.way .go:hover{color:var(--cherry)}
+@media(max-width:860px){.ways{grid-template-columns:1fr}}
+
+/* ---------- instagram reel, click-to-load facade ---------- */
+.reel-col{max-width:410px;width:100%}
+.reel{
+  position:relative;aspect-ratio:9/16;overflow:hidden;cursor:pointer;
+  background:var(--canopy-2);border:1px solid rgba(22,36,28,.16);
+}
+.reel img{width:100%;height:100%;object-fit:cover;opacity:.78;transition:opacity .4s,transform .8s}
+.reel:hover img{opacity:.9;transform:scale(1.03)}
+.reel .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;color:var(--mist);text-align:center;padding:1.2rem}
+.reel .play .ring{width:70px;height:70px;border-radius:50%;border:1px solid var(--mist);display:flex;align-items:center;justify-content:center;transition:background .3s,color .3s}
+.reel:hover .play .ring{background:var(--mist);color:var(--canopy)}
+.reel .play .lbl{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase}
+.reel.loaded{aspect-ratio:auto;background:transparent;border:0;cursor:default;min-height:400px}
+.reel.loaded .play{display:none}
+.reel-note{font-size:.78rem;color:var(--muted);margin-top:.85rem;line-height:1.5}
+
+/* ---------- sun / local science ---------- */
+.sun{background:var(--jade-pale)}
+.sun .arc{position:relative;height:1px;background:rgba(22,36,28,.22);margin:2.8rem 0 0}
+.sun .arc i{position:absolute;left:0;top:-6px;width:13px;height:13px;border-radius:50%;background:var(--cherry)}
+.tri-col{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.4rem);margin-top:2.4rem}
+.lens{
+  position:relative;overflow:hidden;background:var(--paper);
+  border:1px solid rgba(22,36,28,.16);
+  padding:clamp(1.5rem,3vw,2rem) clamp(1.4rem,2.4vw,1.8rem) clamp(7rem,13vw,10rem);
+}
+.lens .wm{position:absolute;inset:0;z-index:0}
+.lens .wm img{width:100%;height:100%;object-fit:cover;filter:saturate(.4) contrast(1.04)}
+.lens .wm::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(to bottom,rgba(248,249,246,.975) 0%,rgba(248,249,246,.93) 36%,rgba(248,249,246,.6) 70%,rgba(248,249,246,.34) 100%);
+}
+.lens-body{position:relative;z-index:1}
+.lens h3{font-size:1.4rem;margin-bottom:.7rem}
+.lens p{font-size:.97rem;color:var(--leaf)}
+.lens .k{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cherry);font-weight:600;margin-bottom:.9rem}
+@media(max-width:760px){.tri-col{grid-template-columns:1fr}.lens{padding-bottom:clamp(6rem,26vw,8rem)}}
+.attrib{margin-top:2.6rem;padding:1.2rem 1.4rem;background:rgba(22,36,28,.055);border-left:2px solid var(--leaf);max-width:64ch;font-size:.87rem;line-height:1.6;color:var(--leaf)}
+
+/* ---------- wow band ---------- */
+.wow{background:var(--espresso);color:var(--mist);padding:clamp(4rem,8vw,7rem) 0}
+.wow h2{color:var(--mist)}
+.wow .lede{color:#C3BBAE}
+.wow-cards{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,3vw,2.5rem);margin-top:3rem}
+.wow-card{border:1px solid rgba(233,237,230,.22);padding:clamp(1.6rem,3vw,2.3rem);display:flex;flex-direction:column}
+.wow-card .num{font-family:var(--serif);font-size:2.6rem;color:var(--cherry-hot);line-height:1;margin-bottom:1rem}
+.wow-card h3{font-size:1.55rem;color:var(--mist);margin-bottom:.8rem}
+.wow-card p{color:#C3BBAE;font-size:.97rem;flex:1}
+.wow-card .go{margin-top:1.6rem;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid var(--cherry-hot);padding-bottom:2px;align-self:flex-start;color:var(--mist)}
+@media(max-width:860px){.wow-cards{grid-template-columns:1fr}}
+
+/* ---------- lead magnet ---------- */
+.magnet{background:var(--mist)}
+.magnet .cover{
+  aspect-ratio:3/4;background:var(--canopy);color:var(--mist);
+  padding:clamp(1.8rem,4vw,3rem);display:flex;flex-direction:column;justify-content:space-between;
+  max-width:330px;box-shadow:14px 14px 0 rgba(22,36,28,.14);
+}
+.magnet .cover .kicker{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--jade)}
+.magnet .cover h3{font-family:var(--serif);font-size:2.15rem;line-height:1.05;margin:1.2rem 0 0;color:var(--mist)}
+.magnet .cover .foot{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--on-dark-muted)}
+.form{margin-top:1.9rem;max-width:30rem}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.form input{
+  width:100%;padding:.9rem .95rem;font:inherit;font-size:.95rem;margin-bottom:.7rem;
+  border:1px solid rgba(22,36,28,.24);background:#fff;color:var(--canopy);border-radius:2px;
+}
+.form input::placeholder{color:#8A968A}
+.form .btn{width:100%;margin-top:.3rem}
+.form .err{color:var(--cherry);font-size:.83rem;margin-top:.6rem;display:none}
+.form .err.show{display:block}
+.form .fineprint{font-size:.76rem;color:var(--muted);margin-top:.9rem;line-height:1.5}
+.thanks{display:none;border:1px solid var(--leaf);padding:1.6rem;background:#fff;margin-top:1.9rem;max-width:30rem}
+.thanks.show{display:block}
+.thanks h3{font-size:1.5rem;margin-bottom:.6rem}
+@media(max-width:520px){.form .row{grid-template-columns:1fr}}
+
+/* ---------- testimonials ---------- */
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.tcard{background:var(--paper);border:1px solid rgba(22,36,28,.16)}
+.tslot{aspect-ratio:4/5;background:var(--jade-pale);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.9rem;color:var(--leaf);text-align:center;padding:1.2rem;border-bottom:1px solid rgba(22,36,28,.16)}
+.tslot .ring{width:56px;height:56px;border-radius:50%;border:1px solid var(--leaf);display:flex;align-items:center;justify-content:center}
+.tslot .lbl{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase}
+.tcard .body{padding:1.3rem}
+.tcard .body h3{font-family:var(--sans);font-size:.95rem;font-weight:600;margin-bottom:.4rem}
+.tag{display:inline-block;font-size:.63rem;letter-spacing:.15em;text-transform:uppercase;background:var(--cherry);color:#fff;padding:.28rem .6rem;margin-bottom:.9rem}
+@media(max-width:860px){.tgrid{grid-template-columns:1fr}}
+
+/* ---------- instagram ---------- */
+.ig{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin-top:2.6rem}
+.ig a{position:relative;aspect-ratio:1;overflow:hidden;display:block;background:var(--jade-pale)}
+.ig img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.ig a:hover img{transform:scale(1.07)}
+.ig a::after{content:"";position:absolute;inset:0;background:rgba(22,36,28,.18);opacity:0;transition:opacity .35s}
+.ig a:hover::after{opacity:1}
+@media(max-width:760px){.ig{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- reasons ---------- */
+.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:3rem;border-top:1px solid rgba(233,237,230,.22)}
+.reason{padding:1.9rem 2rem 1.9rem 0;border-bottom:1px solid rgba(233,237,230,.22);display:flex;gap:1.5rem}
+.reason .idx{font-family:var(--serif);font-size:1rem;color:var(--jade);flex:none;padding-top:.35rem;min-width:1.8rem}
+.reason h3{font-size:1.22rem;margin-bottom:.45rem;color:var(--on-dark)}
+.reason p{font-size:.94rem;color:var(--on-dark-muted)}
+@media(max-width:760px){.reasons{grid-template-columns:1fr}.reason{padding-right:0}}
+
+/* ---------- visit + faq ---------- */
+.facts{list-style:none;margin:2rem 0 0;padding:0}
+.facts li{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:.95rem 0;border-bottom:1px solid rgba(22,36,28,.14);font-size:.97rem}
+.facts .k{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:600;padding-top:.28rem}
+.facts a{color:var(--cherry);text-decoration:none;border-bottom:1px solid currentColor}
+@media(max-width:520px){.facts li{grid-template-columns:1fr;gap:.15rem}}
+.faq{margin-top:1rem;border-top:1px solid rgba(22,36,28,.14)}
+.faq details{border-bottom:1px solid rgba(22,36,28,.14)}
+.faq summary{list-style:none;cursor:pointer;padding:1.15rem 2.2rem 1.15rem 0;position:relative;font-weight:600;font-size:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:.3rem;top:1rem;font-size:1.4rem;color:var(--cherry);font-weight:400;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 2.2rem 1.4rem 0;color:var(--leaf);font-size:.97rem;max-width:62ch}
+
+/* ---------- footer ---------- */
+.foot{background:var(--canopy);color:var(--on-dark);padding:clamp(3.5rem,7vw,5.5rem) 0 2rem}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem;padding-bottom:3rem;border-bottom:1px solid rgba(233,237,230,.2)}
+.foot h3{font-family:var(--sans);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--jade);margin-bottom:1.1rem;font-weight:600}
+.foot ul{list-style:none;margin:0;padding:0}
+.foot li{margin-bottom:.6rem}
+.foot a{text-decoration:none;font-size:.94rem;color:var(--on-dark-muted);transition:color .25s}
+.foot a:hover{color:var(--mist)}
+.foot .mark{font-family:var(--serif);font-size:1.9rem;line-height:1.1;color:var(--mist);max-width:14ch}
+.foot-bot{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;padding-top:1.6rem;font-size:.8rem;color:var(--on-dark-muted)}
+@media(max-width:760px){.foot-top{grid-template-columns:1fr 1fr}.foot .mark{grid-column:1/-1}}
+
+/* ---------- sticky mobile bar ---------- */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;background:var(--canopy);border-top:1px solid rgba(233,237,230,.2);padding:.7rem .9rem;gap:.55rem}
+.bar a{flex:1;text-align:center;text-decoration:none;padding:.85rem .5rem;border-radius:999px;font-size:.82rem;font-weight:600;color:var(--mist);border:1px solid rgba(233,237,230,.4)}
+.bar a.p{background:var(--cherry);border-color:var(--cherry)}
+@media(max-width:860px){.bar{display:flex}#rail{display:none}#railbar{display:block}body{padding-bottom:4.6rem}}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .pulse{animation:none}
+  *{transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+
+<div id="railbar"><i></i></div>
+<div id="rail" aria-hidden="true">
+  <div class="track"></div>
+  <div class="fill"><span></span></div>
+  <div class="tip"></div>
+  <div class="cap">Cherry</div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">Tamborine Mountain<b>Coffee Estate</b></a>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#brunch">Brunch</a></li>
+      <li><a href="#ways">The farm</a></li>
+      <li><a href="#adopt">Adopt a tree</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn-primary" href="https://www.tamborinemountaincoffee.com.au/bookings">Book a table</a>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO — watermark, JD 1 / 2 / 3 ============ -->
+<section class="hero">
+  <div class="hero-bg">
+    <img id="heroPoster"
+         src="https://static.wixstatic.com/media/716468_69dfac51cb0c4aba8205523d0085b5d4~mv2.jpg/v1/fit/w_1600,h_2400,q_90,enc_avif,quality_auto/716468_69dfac51cb0c4aba8205523d0085b5d4~mv2.jpg"
+         data-fallback="https://static.wixstatic.com/media/716468_69dfac51cb0c4aba8205523d0085b5d4~mv2.jpg/v1/fit/w_480,h_722,q_90,enc_avif,quality_auto/716468_69dfac51cb0c4aba8205523d0085b5d4~mv2.jpg"
+         alt="The plantation and café grounds at Tamborine Mountain Coffee Plantation">
+    <video id="heroVideo" autoplay muted loop playsinline preload="none">
+      <source src="assets/hero-loop.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-inner">
+    <div class="wrap">
+      <p class="eyebrow on-dark">Tamborine Mountain · Queensland</p>
+      <h1 class="d-xl">The coffee in your cup travelled 14,000&nbsp;kilometres. <em>Ours travelled 50 metres.</em></h1>
+      <p class="lede">Your flat white was grown over the back fence, picked this season, and roasted in the shed you can see from your seat.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#brunch">Book a table</a>
+        <a class="btn btn-ghost on-dark" href="#welcome">Watch the harvest</a>
+      </div>
+      <p class="hero-note"><span class="pulse"></span> Brunch <b>Friday to Monday, 7am–2pm</b> · Walk the Coffee Trail free with every visit</p>
+    </div>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="wrap">
+    650 trees behind the café<span class="sep">·</span>Roasted on site<span class="sep">·</span>Brunch <b>Fri–Mon 7am–2pm</b><span class="sep">·</span>Tastings <b>Sat &amp; Sun 10am</b><span class="sep">·</span>64 Alpine Terrace, Tamborine Mountain
+  </div>
+</div>
+
+<!-- ============ AGITATE — JD 2 ============ -->
+<section class="sec sec-paper">
+  <div class="wrap agitate rv">
+    <p class="eyebrow">Why bother driving up the range</p>
+    <h2 class="d-l">You can get a good flat white anywhere.<br>That's exactly the problem.</h2>
+    <div class="col2">
+      <p>Australians drink an extraordinary amount of coffee, and about 99% of it is imported — grown on a farm nobody at your table can name, in a country nobody at your table has visited, roasted somewhere in an industrial estate weeks before it reached the cup. It's fine. It's always fine. And it's forgotten by the time you're back in the car.</p>
+      <p>So the Saturday morning question isn't really where the food is good. Food is good in a lot of places. The question is which forty minutes of driving gives you something you'll still be talking about on Sunday.</p>
+      <p>Here there are 650 coffee trees growing behind a 120-year-old Queenslander, hand-picked, grown without sprays, under a rainforest canopy we're replanting so the cherries ripen instead of burning. You can point at the row your coffee came from. You can walk down it after you eat.</p>
+      <p>Almost nobody in this country has stood in a coffee plantation. You're forty minutes away from one.</p>
+    </div>
+    <p class="pullquote">Brunch is the reason you come. The farm is the reason you remember it.</p>
+  </div>
+</section>
+
+<!-- ============ BRUNCH — primary conversion ============ -->
+<section class="sec" id="brunch">
+  <div class="wrap">
+    <div class="split top">
+      <div class="rv">
+        <div class="brunch-img">
+          <img src="https://static.wixstatic.com/media/716468_a1ebaa45d48d4a24ac2e5997ce3a6771~mv2_d_4032_3024_s_4_2.jpg/v1/crop/x_0,y_212,w_4032,h_2599/fill/w_1100,h_710,al_c,q_85,enc_avif,quality_auto/board1.jpg"
+               data-fallback="https://static.wixstatic.com/media/716468_a1ebaa45d48d4a24ac2e5997ce3a6771~mv2_d_4032_3024_s_4_2.jpg/v1/crop/x_0,y_212,w_4032,h_2599/fill/w_501,h_323,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/board1.jpg"
+               alt="A brunch board served at the plantation café">
+          <p class="stamp">Summer<br>brunch menu</p>
+        </div>
+        <div class="book">
+          <h3>Book your table</h3>
+          <p class="small">Brunch runs Friday to Monday, 7am–2pm. Weekends fill first.</p>
+          <div class="fields">
+            <div>
+              <label for="bGuests">Guests</label>
+              <select id="bGuests">
+                <option value="">Select</option>
+                <option>2 people</option><option>3 people</option><option>4 people</option>
+                <option>5 people</option><option>6 people</option><option>7+ people</option>
+              </select>
+            </div>
+            <div>
+              <label for="bDate">Date</label>
+              <input type="date" id="bDate">
+            </div>
+            <div>
+              <label for="bTime">Time</label>
+              <select id="bTime">
+                <option value="">Select</option>
+                <option>7:30 am</option><option>8:30 am</option><option>9:30 am</option>
+                <option>10:30 am</option><option>11:30 am</option><option>12:30 pm</option>
+              </select>
+            </div>
+          </div>
+          <a class="btn btn-primary" id="bGo" href="https://www.tamborinemountaincoffee.com.au/bookings">Check availability</a>
+          <p class="err" id="bErr">Choose guests, a date and a time to check availability.</p>
+          <p class="small" style="margin-top:.9rem">Or call <a href="tel:+61417989736" style="color:var(--cherry)">0417 989 736</a> · <a href="https://www.tamborinemountaincoffee.com.au/menu" style="color:var(--cherry)">See the menu</a></p>
+        </div>
+      </div>
+      <div class="rv">
+        <p class="eyebrow">The main event</p>
+        <h2 class="d-l">Brunch, with the farm as the view</h2>
+        <p class="lede">Two hundred and fifty seats across a 120-year-old Queenslander, half an acre of lawn and an alfresco terrace under the trees. Generous plates, mountain air, and estate coffee poured fifty metres from where it grew.</p>
+        <ul class="incl">
+          <li><b>Estate coffee</b> — grown, hand-picked, processed and roasted on this property. Not a blend from elsewhere with our name on it.</li>
+          <li><b>Farm to table, literally</b> — produce and herbs grown on site go straight onto the plate, and the menu shifts with what's ready.</li>
+          <li><b>The Coffee Trail, free with every table</b> — a self-guided walk through the plantation with QR-linked videos at each stage, seed to cup.</li>
+          <li><b>Room for the whole group</b> — indoor and outdoor seating for birthdays, clubs and reunions, with a brew bar out the back.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WELCOME VIDEO — JD 4 ============ -->
+<section class="sec sec-canopy" id="welcome">
+  <div class="wrap">
+    <div class="split">
+      <div class="rv">
+        <p class="eyebrow on-dark">Ninety seconds</p>
+        <h2 class="d-l">Meet the people who grow it</h2>
+        <p class="lede">A short walk through the property with the grower — what a coffee cherry actually looks like on the tree, why this mountain can grow it when most of Australia can't, and what happens between picking and pouring.</p>
+        <p class="small" style="color:var(--on-dark-muted);margin-top:1.4rem">Filmed on the estate. Captions on by default.</p>
+      </div>
+      <div class="rv">
+        <div class="vid" id="welcomeVid" role="button" tabindex="0" aria-label="Play the welcome video">
+          <img src="https://static.wixstatic.com/media/716468_7596da6ed84b468cacc0f59d574dcb50~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_1200,h_800,q_90,enc_avif,quality_auto/716468_7596da6ed84b468cacc0f59d574dcb50~mv2_d_5760_3840_s_4_2.jpg"
+               data-fallback="https://static.wixstatic.com/media/716468_7596da6ed84b468cacc0f59d574dcb50~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_480,h_320,q_90,enc_avif,quality_auto/716468_7596da6ed84b468cacc0f59d574dcb50~mv2_d_5760_3840_s_4_2.jpg"
+               alt="Looking across the coffee rows on the plantation">
+          <div class="play">
+            <span class="ring"><span class="tri"></span></span>
+            <span class="lbl">Welcome video · 1:30</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THREE WAYS — JD 5 ============ -->
+<section class="sec" id="ways">
+  <div class="wrap">
+    <div class="rv" style="max-width:44rem">
+      <p class="eyebrow">How to spend the morning</p>
+      <h2 class="d-l">Three ways in. Start with brunch.</h2>
+      <p class="lede" style="margin-top:1.2rem">Most people come to eat and end up staying for the farm. Do as much or as little of it as you like.</p>
+    </div>
+    <div class="ways rv">
+      <div class="way feat">
+        <p class="way-sub">Start here</p>
+        <h3>Brunch at the estate</h3>
+        <p>Seasonal plates built around what's growing on the farm, estate coffee, and a table nobody is going to move you off. The Coffee Trail is included, so walk it off whenever you're ready.</p>
+        <p class="price">Friday to Monday, 7am–2pm</p>
+        <a class="go" href="https://www.tamborinemountaincoffee.com.au/bookings">Book a table</a>
+      </div>
+      <div class="way">
+        <p class="way-sub">Included, free</p>
+        <h3>The Coffee Trail</h3>
+        <p>A self-guided walk through the plantation at your own pace, with signage and QR-linked videos taking you through each stage from seed to cup. Take a coffee with you.</p>
+        <p class="price">Free · no booking needed</p>
+        <a class="go" href="https://www.tamborinemountaincoffee.com.au/plantation-tours">See the trail</a>
+      </div>
+      <div class="way">
+        <p class="way-sub">Go deeper</p>
+        <h3>Guided tasting</h3>
+        <p>A walk through the plantation and roasting shed with a guide, then a seated tasting of three single-origin coffees grown here, finishing with the estate latte you can't order anywhere else.</p>
+        <p class="price">Sat &amp; Sun 10am · book 24h ahead</p>
+        <a class="go" href="https://www.tamborinemountaincoffee.com.au/bookings">Book the tasting</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE REEL ============ -->
+<section class="sec sec-paper">
+  <div class="wrap">
+    <div class="split">
+      <div class="rv">
+        <p class="eyebrow">See it before you come</p>
+        <h2 class="d-l">A walk through the trail, in about a minute</h2>
+        <p class="lede" style="margin-top:1.1rem">The self-guided Coffee Trail runs from the seedling nursery through the rows, the wash station and the roaster. It's free, it needs no booking, and you can do it with a takeaway coffee in your hand.</p>
+        <p class="small" style="margin-top:1.4rem">Filmed on the farm. Tap to play with sound.</p>
+        <div class="hero-cta" style="margin-top:1.6rem">
+          <a class="btn btn-primary" href="https://www.tamborinemountaincoffee.com.au/bookings">Book a table</a>
+        </div>
+      </div>
+      <div class="rv">
+        <div class="reel-col">
+          <div class="reel" id="reelTrail"
+               data-permalink="https://www.instagram.com/reel/DQGttIpCcoN/"
+               role="button" tabindex="0" aria-label="Play the Coffee Trail reel">
+            <img src="https://static.wixstatic.com/media/716468_9579ee8eedd94e40b3004dca2e9a7e2f~mv2_d_3024_3565_s_4_2.jpg/v1/fit/w_700,h_1244,q_88,enc_avif,quality_auto/IMG_8570_JPG.jpg"
+                 data-fallback="https://static.wixstatic.com/media/716468_9579ee8eedd94e40b3004dca2e9a7e2f~mv2_d_3024_3565_s_4_2.jpg/v1/fill/w_344,h_344,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_8570_JPG.jpg"
+                 alt="Coffee cherries being harvested on the plantation">
+            <div class="play">
+              <span class="ring"><span class="tri"></span></span>
+              <span class="lbl">Watch the trail</span>
+            </div>
+          </div>
+          <p class="reel-note">Nothing loads from Instagram until you tap — the page stays fast, and no data goes to Meta unless a visitor asks for it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY LOCAL — Kruse ============ -->
+<section class="sec sun">
+  <div class="wrap">
+    <div class="rv" style="max-width:50rem">
+      <p class="eyebrow">A different reason to eat local</p>
+      <h2 class="d-l">Grown under the same sun you woke up in</h2>
+      <p class="lede" style="margin-top:1.2rem">There's an argument that eating and drinking what grows where you live isn't just better for the farmer down the road — it's better for you, because your body and your food are both running on the same light.</p>
+    </div>
+    <div class="arc rv"><i></i></div>
+    <div class="tri-col rv">
+      <div class="lens">
+        <div class="wm">
+          <img src="https://static.wixstatic.com/media/716468_ea48e63be6ba47bc8f6a4356deb1b896~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_900,h_1100,q_88,enc_avif,quality_auto/716468_ea48e63be6ba47bc8f6a4356deb1b896~mv2_d_5760_3840_s_4_2.jpg"
+               data-fallback="https://static.wixstatic.com/media/716468_ea48e63be6ba47bc8f6a4356deb1b896~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_480,h_320,q_90,enc_avif,quality_auto/716468_ea48e63be6ba47bc8f6a4356deb1b896~mv2_d_5760_3840_s_4_2.jpg"
+               alt="" aria-hidden="true">
+        </div>
+        <div class="lens-body">
+          <p class="k">Light</p>
+          <h3>A plant is a record of its sun</h3>
+          <p>Every coffee cherry is built out of photons. Dr Jack Kruse's argument is that food carries the signature of the latitude and season it grew in, and that eating food grown under your own sky keeps your biology in step with where you actually are — rather than importing information from a farm on the other side of the equator.</p>
+        </div>
+      </div>
+      <div class="lens">
+        <div class="wm">
+          <img src="https://static.wixstatic.com/media/716468_61d18b5065054bb1a87da388d8af2964~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_900,h_1100,q_88,enc_avif,quality_auto/716468_61d18b5065054bb1a87da388d8af2964~mv2_d_5760_3840_s_4_2.jpg"
+               data-fallback="https://static.wixstatic.com/media/716468_61d18b5065054bb1a87da388d8af2964~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_480,h_320,q_90,enc_avif,quality_auto/716468_61d18b5065054bb1a87da388d8af2964~mv2_d_5760_3840_s_4_2.jpg"
+               alt="" aria-hidden="true">
+        </div>
+        <div class="lens-body">
+          <p class="k">Altitude</p>
+          <h3>Five hundred metres up</h3>
+          <p>Kruse writes about deuterium, a heavy isotope of hydrogen, and argues that food grown in strong sunlight at altitude carries less of it — and that our mitochondria run more efficiently on it. This plateau sits a few hundred metres above the coast you can see from the lookouts, which is part of why coffee grows here at all.</p>
+        </div>
+      </div>
+      <div class="lens">
+        <div class="wm">
+          <img src="https://static.wixstatic.com/media/716468_802490190565466b92d6c563f778faf4~mv2.jpg/v1/fit/w_900,h_1100,q_88,enc_avif,quality_auto/716468_802490190565466b92d6c563f778faf4~mv2.jpg"
+               data-fallback="https://static.wixstatic.com/media/716468_802490190565466b92d6c563f778faf4~mv2.jpg/v1/fit/w_480,h_321,q_90,enc_avif,quality_auto/716468_802490190565466b92d6c563f778faf4~mv2.jpg"
+               alt="" aria-hidden="true">
+        </div>
+        <div class="lens-body">
+          <p class="k">Timing</p>
+          <h3>Breakfast outdoors, in the morning</h3>
+          <p>The one piece of this that mainstream science does back: morning light sets your circadian clock, and getting it early and outdoors helps you sleep that night. Brunch on a terrace at 8am, up a mountain, in the actual sun, is about the best version of that going.</p>
+        </div>
+      </div>
+    </div>
+    <p class="attrib rv">A note on the above: these ideas come from Dr Jack Kruse, a neurosurgeon who writes on mitochondrial and circadian biology. The light and deuterium arguments sit outside mainstream nutritional science and are contested. We find them a compelling way to think about local food, and we offer them as a point of view rather than as health advice.</p>
+  </div>
+</section>
+
+<!-- ============ WOW BAND ============ -->
+<section class="wow" id="adopt">
+  <div class="wrap">
+    <div class="rv" style="max-width:46rem">
+      <p class="eyebrow" style="color:var(--cherry-hot)">Only here</p>
+      <h2 class="d-l">Two things you can't do at any other café in Queensland</h2>
+      <p class="lede" style="margin-top:1.2rem">Cellar doors have wine clubs. We have something better, because coffee is a tree — and a tree can have your name on it.</p>
+    </div>
+    <div class="wow-cards rv">
+      <div class="wow-card">
+        <p class="num">01</p>
+        <h3>Produce your own microlot</h3>
+        <p>Spend a harvest day on the farm and walk away with a single origin that is genuinely yours. Coffee and a briefing to start, then a picking pouch and a morning in the trees filling a bucket with your own cherries. Lunch and a drink on the house. A processing class and a cupping of premium lots, so you can choose how yours is made. Then we ferment and dry it, emailing you as it goes, invite you back for a roasting day, and send your microlot home. We're not aware of anywhere else in the world doing this.</p>
+        <a class="go" href="https://www.tamborinemountaincoffee.com.au/microlot">See harvest dates</a>
+      </div>
+      <div class="wow-card">
+        <p class="num">02</p>
+        <h3>Adopt a coffee tree</h3>
+        <p>Put your name on one of the 650 trees behind the café. Visit it whenever you like, watch it flower and fruit through the year, and when harvest comes, its cherries are picked, roasted and sent to you. Roughly a year of coffee from one tree with your name on the tag — and a very good reason to keep coming back up the mountain.</p>
+        <a class="go" href="#magnet">Join the waitlist</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEAD MAGNET — JD 6 ============ -->
+<section class="sec magnet" id="magnet">
+  <div class="wrap">
+    <div class="split">
+      <div class="rv">
+        <div class="cover">
+          <p class="kicker">Free guide</p>
+          <h3>The Mountain Weekender</h3>
+          <p class="foot">A proper day on Tamborine Mountain, planned by people who live on it</p>
+        </div>
+      </div>
+      <div class="rv">
+        <p class="eyebrow">Before you drive up</p>
+        <h2 class="d-l">Get the guide. Get your first estate latte on us.</h2>
+        <p class="lede" style="margin-top:1.1rem">Where to go after brunch, which lookouts are worth the walk, what's open when, and the mistakes that turn a good day trip into a long drive for nothing. Free, and yours in about ten seconds.</p>
+        <form class="form" id="magnetForm" novalidate>
+          <div class="row">
+            <input type="text" id="mName" placeholder="First name" autocomplete="given-name">
+            <input type="tel" id="mPhone" placeholder="Mobile (optional)" autocomplete="tel">
+          </div>
+          <input type="email" id="mEmail" placeholder="Email address" autocomplete="email">
+          <button class="btn btn-primary" type="submit">Send me the guide</button>
+          <p class="err" id="mErr">Enter a valid email address so we know where to send it.</p>
+          <p class="fineprint">We'll send the guide, then a note when harvest opens and when seasonal experiences are released. Unsubscribe any time.</p>
+        </form>
+        <div class="thanks" id="magnetThanks">
+          <h3>On its way</h3>
+          <p class="small">Check your inbox for The Mountain Weekender. Your first estate latte is on us — just mention it when you order.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIDEO TESTIMONIALS — JD 7 ============ -->
+<section class="sec sec-paper">
+  <div class="wrap">
+    <div class="rv" style="max-width:44rem">
+      <p class="eyebrow">In their words</p>
+      <h2 class="d-l">Filmed at the table, not typed into a form</h2>
+      <p class="lede" style="margin-top:1.1rem">Written reviews are easy to fake and everybody knows it. Video isn't.</p>
+    </div>
+    <div class="tgrid rv">
+      <div class="tcard">
+        <div class="tslot"><span class="ring"><span class="tri"></span></span><span class="lbl">Slot 1 · 30 sec</span></div>
+        <div class="body"><span class="tag">To be filmed</span><h3>The weekend regulars</h3><p class="small">A local couple on why they drive up most Saturdays and what they order.</p></div>
+      </div>
+      <div class="tcard">
+        <div class="tslot"><span class="ring"><span class="tri"></span></span><span class="lbl">Slot 2 · 30 sec</span></div>
+        <div class="body"><span class="tag">To be filmed</span><h3>The first-timers</h3><p class="small">Visitors reacting to seeing coffee growing for the first time, filmed on the trail.</p></div>
+      </div>
+      <div class="tcard">
+        <div class="tslot"><span class="ring"><span class="tri"></span></span><span class="lbl">Slot 3 · 30 sec</span></div>
+        <div class="body"><span class="tag">To be filmed</span><h3>The group booking</h3><p class="small">An organiser on running a birthday or club outing here, and how it went.</p></div>
+      </div>
+    </div>
+    <p class="small rv" style="margin-top:1.6rem;max-width:60ch">These are deliberately empty. Real video testimonials are the single highest-converting element on a page like this, and inventing them would be worse than leaving the gap visible — one shoot morning fills all three.</p>
+  </div>
+</section>
+
+<!-- ============ INSTAGRAM ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="rv" style="max-width:44rem">
+      <p class="eyebrow">@tamborinemtcoffee</p>
+      <h2 class="d-l">The farm, most days</h2>
+      <p class="lede" style="margin-top:1.1rem">Harvest, roasting, what's coming out of the kitchen, and the mountain doing its thing. This grid pulls live from Instagram — nobody has to update it.</p>
+    </div>
+    <div class="ig rv">
+      <a href="https://www.instagram.com/tamborinemtcoffee/" aria-label="View on Instagram"><img src="https://static.wixstatic.com/media/716468_61d18b5065054bb1a87da388d8af2964~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_600,h_600,q_85,enc_avif,quality_auto/716468_61d18b5065054bb1a87da388d8af2964~mv2_d_5760_3840_s_4_2.jpg" data-fallback="https://static.wixstatic.com/media/716468_61d18b5065054bb1a87da388d8af2964~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_480,h_320,q_90,enc_avif,quality_auto/716468_61d18b5065054bb1a87da388d8af2964~mv2_d_5760_3840_s_4_2.jpg" alt="Plantation view"></a>
+      <a href="https://www.instagram.com/tamborinemtcoffee/" aria-label="View on Instagram"><img src="https://static.wixstatic.com/media/716468_b80f5aede3b54dc9a9d1983eae274545~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_600,h_600,q_85,enc_avif,quality_auto/716468_b80f5aede3b54dc9a9d1983eae274545~mv2_d_5760_3840_s_4_2.jpg" data-fallback="https://static.wixstatic.com/media/716468_b80f5aede3b54dc9a9d1983eae274545~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_480,h_320,q_90,enc_avif,quality_auto/716468_b80f5aede3b54dc9a9d1983eae274545~mv2_d_5760_3840_s_4_2.jpg" alt="On the farm"></a>
+      <a href="https://www.instagram.com/tamborinemtcoffee/" aria-label="View on Instagram"><img src="https://static.wixstatic.com/media/716468_4d66ca72d6d34d5caab4c4627b0c0408~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_600,h_600,q_85,enc_avif,quality_auto/716468_4d66ca72d6d34d5caab4c4627b0c0408~mv2_d_5760_3840_s_4_2.jpg" data-fallback="https://static.wixstatic.com/media/716468_4d66ca72d6d34d5caab4c4627b0c0408~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_480,h_317,q_90,enc_avif,quality_auto/716468_4d66ca72d6d34d5caab4c4627b0c0408~mv2_d_5760_3840_s_4_2.jpg" alt="Coffee processing"></a>
+      <a href="https://www.instagram.com/tamborinemtcoffee/" aria-label="View on Instagram"><img src="https://static.wixstatic.com/media/716468_ea48e63be6ba47bc8f6a4356deb1b896~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_600,h_600,q_85,enc_avif,quality_auto/716468_ea48e63be6ba47bc8f6a4356deb1b896~mv2_d_5760_3840_s_4_2.jpg" data-fallback="https://static.wixstatic.com/media/716468_ea48e63be6ba47bc8f6a4356deb1b896~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_480,h_320,q_90,enc_avif,quality_auto/716468_ea48e63be6ba47bc8f6a4356deb1b896~mv2_d_5760_3840_s_4_2.jpg" alt="The estate"></a>
+      <a href="https://www.instagram.com/tamborinemtcoffee/" aria-label="View on Instagram"><img src="https://static.wixstatic.com/media/716468_513ab10fec11424c8d6e48eb9dade307~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_600,h_600,q_85,enc_avif,quality_auto/716468_513ab10fec11424c8d6e48eb9dade307~mv2_d_5760_3840_s_4_2.jpg" data-fallback="https://static.wixstatic.com/media/716468_513ab10fec11424c8d6e48eb9dade307~mv2_d_5760_3840_s_4_2.jpg/v1/fit/w_480,h_320,q_90,enc_avif,quality_auto/716468_513ab10fec11424c8d6e48eb9dade307~mv2_d_5760_3840_s_4_2.jpg" alt="Coffee cherries on the branch"></a>
+      <a href="https://www.instagram.com/tamborinemtcoffee/" aria-label="View on Instagram"><img src="https://static.wixstatic.com/media/716468_bea4d148e5764849af2ec4b6e822d91f~mv2.jpg/v1/fit/w_600,h_600,q_85,enc_avif,quality_auto/716468_bea4d148e5764849af2ec4b6e822d91f~mv2.jpg" data-fallback="https://static.wixstatic.com/media/716468_bea4d148e5764849af2ec4b6e822d91f~mv2.jpg/v1/fit/w_480,h_321,q_90,enc_avif,quality_auto/716468_bea4d148e5764849af2ec4b6e822d91f~mv2.jpg" alt="The café"></a>
+      <a href="https://www.instagram.com/tamborinemtcoffee/" aria-label="View on Instagram"><img src="https://static.wixstatic.com/media/716468_802490190565466b92d6c563f778faf4~mv2.jpg/v1/fit/w_600,h_600,q_85,enc_avif,quality_auto/716468_802490190565466b92d6c563f778faf4~mv2.jpg" data-fallback="https://static.wixstatic.com/media/716468_802490190565466b92d6c563f778faf4~mv2.jpg/v1/fit/w_480,h_321,q_90,enc_avif,quality_auto/716468_802490190565466b92d6c563f778faf4~mv2.jpg" alt="Inside the café"></a>
+      <a href="https://www.instagram.com/tamborinemtcoffee/" aria-label="View on Instagram"><img src="https://static.wixstatic.com/media/716468_6f612852e5654d07a60caf80fe222025~mv2.jpg/v1/fit/w_600,h_600,q_85,enc_avif,quality_auto/716468_6f612852e5654d07a60caf80fe222025~mv2.jpg" data-fallback="https://static.wixstatic.com/media/716468_6f612852e5654d07a60caf80fe222025~mv2.jpg/v1/fit/w_480,h_330,q_90,enc_avif,quality_auto/716468_6f612852e5654d07a60caf80fe222025~mv2.jpg" alt="On the grounds"></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REASONS — JD 8 ============ -->
+<section class="sec sec-canopy">
+  <div class="wrap">
+    <div class="rv" style="max-width:44rem">
+      <p class="eyebrow on-dark">Still deciding</p>
+      <h2 class="d-l">Six reasons it's worth the drive</h2>
+    </div>
+    <div class="reasons rv">
+      <div class="reason"><span class="idx">i</span><div><h3>Award-winning, and not by a whisker</h3><p>Tamborine Mountain Naturals took the Golden Bean Award for Australian and New Zealand grown coffee, milk-based, in 2019 — from the largest roasting competition in the world.</p></div></div>
+      <div class="reason"><span class="idx">ii</span><div><h3>It's a real farm</h3><p>650 trees, hand-picked, grown without sprays under a rainforest canopy we're replanting. Harvested, processed, roasted and brewed on the property.</p></div></div>
+      <div class="reason"><span class="idx">iii</span><div><h3>Almost nobody in Australia has seen this</h3><p>Around 99% of the coffee drunk in this country is imported. You can stand in a plantation forty minutes from the Gold Coast.</p></div></div>
+      <div class="reason"><span class="idx">iv</span><div><h3>The walk is free</h3><p>The Coffee Trail costs nothing and needs no booking. Bring a takeaway coffee and go at your own pace.</p></div></div>
+      <div class="reason"><span class="idx">v</span><div><h3>Room for everyone</h3><p>250 seats across a 120-year-old Queenslander, half an acre of lawn and an alfresco terrace — so big groups actually work here instead of being squeezed in.</p></div></div>
+      <div class="reason"><span class="idx">vi</span><div><h3>You can take it home</h3><p>Beans roasted on site, gift cards that cover the café and the tours, and a tree with your name on it if you want one.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLAN YOUR VISIT ============ -->
+<section class="sec" id="visit">
+  <div class="wrap">
+    <div class="split top">
+      <div class="rv">
+        <p class="eyebrow">Plan your visit</p>
+        <h2 class="d-l">Getting here</h2>
+        <ul class="facts">
+          <li><span class="k">Brunch</span><span>Friday to Monday, 7am–2pm</span></li>
+          <li><span class="k">Address</span><span>64 Alpine Terrace, Tamborine Mountain, QLD 4272<br><a href="https://maps.google.com/?q=64+Alpine+Terrace+Tamborine+Mountain+QLD">Open in Maps</a></span></li>
+          <li><span class="k">Drive time</span><span>About 40 minutes from the Gold Coast, an hour from Brisbane</span></li>
+          <li><span class="k">Phone</span><span><a href="tel:+61417989736">0417 989 736</a></span></li>
+          <li><span class="k">Email</span><span><a href="mailto:tamborinemtcoffee@gmail.com">tamborinemtcoffee@gmail.com</a></span></li>
+          <li><span class="k">Tastings</span><span>Saturdays and Sundays, 10am. Book at least 24 hours ahead.</span></li>
+          <li><span class="k">Access</span><span>Wheelchair accessible. Allergies and intolerances catered for.</span></li>
+          <li><span class="k">Gift cards</span><span><a href="https://app.squareup.com/gift/MLZBR7Z565ZYV/order">Buy online</a> — valid in the café and towards tours</span></li>
+        </ul>
+      </div>
+      <div class="rv">
+        <p class="eyebrow">Before you ask</p>
+        <h2 class="d-l">Questions</h2>
+        <div class="faq">
+          <details><summary>When are you open?</summary><p class="a">Full brunch service runs Friday to Monday, 7am to 2pm. Guided tastings run Saturdays and Sundays at 10am and need booking at least 24 hours ahead.</p></details>
+          <details><summary>Do we need to book for brunch?</summary><p class="a">Not strictly, but weekends fill up and the drive is too long to risk it. Booking takes a minute and holds your table.</p></details>
+          <details><summary>Is the Coffee Trail really free?</summary><p class="a">Yes. It's self-guided, needs no booking, and there's signage and QR-linked video at each stage. Grab a takeaway coffee and walk it whenever you like.</p></details>
+          <details><summary>What's the difference between the trail and the guided tasting?</summary><p class="a">The trail is a free walk you do yourself. The guided experience adds a person walking you through the plantation and roasting shed, then a seated tasting of three single-origin coffees grown here, finishing with the estate latte that's only available on the tour.</p></details>
+          <details><summary>Can you do large groups?</summary><p class="a">Yes — 250 seats across indoor and outdoor spaces, plus half an acre of lawn. Get in touch and we'll help you plan it.</p></details>
+          <details><summary>What's the brew bar?</summary><p class="a">Our space for coffee education and exploration, behind the restaurant — a taste tour of coffee from our own backyard and from premier growing regions around the world, all roasted on site.</p></details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="sec sec-paper" style="text-align:center">
+  <div class="wrap rv">
+    <h2 class="d-l" style="max-width:22ch;margin:0 auto">Come up for brunch. Stay for the farm.</h2>
+    <div class="hero-cta" style="justify-content:center;margin-top:2rem">
+      <a class="btn btn-primary" href="https://www.tamborinemountaincoffee.com.au/bookings">Book a table</a>
+      <a class="btn btn-ghost" href="#magnet">Get the free guide</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="mark">Grown, picked and roasted on Tamborine Mountain.</p>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li><a href="https://www.tamborinemountaincoffee.com.au/bookings">Book a table</a></li>
+          <li><a href="https://www.tamborinemountaincoffee.com.au/menu">Menus</a></li>
+          <li><a href="https://www.tamborinemountaincoffee.com.au/plantation-tours">Plantation experiences</a></li>
+          <li><a href="https://www.tamborinemountaincoffee.com.au/brewbar">Brew bar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>More</h3>
+        <ul>
+          <li><a href="#adopt">Adopt a coffee tree</a></li>
+          <li><a href="https://app.squareup.com/gift/MLZBR7Z565ZYV/order">Gift cards</a></li>
+          <li><a href="https://www.tamborinemountaincoffee.com.au/careers">Careers</a></li>
+          <li><a href="https://www.instagram.com/tamborinemtcoffee/">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>64 Alpine Terrace, Tamborine Mountain QLD · 0417 989 736</span>
+      <span>Concept design — not the live site</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions">
+  <a class="p" href="https://www.tamborinemountaincoffee.com.au/bookings">Book a table</a>
+  <a href="tel:+61417989736">Call</a>
+  <a href="https://maps.google.com/?q=64+Alpine+Terrace+Tamborine+Mountain+QLD">Directions</a>
+</nav>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  document.querySelectorAll("img[data-fallback]").forEach(function(img){
+    img.addEventListener("error", function handler(){
+      img.removeEventListener("error", handler);
+      img.src = img.getAttribute("data-fallback");
+    });
+  });
+
+  var hv = document.getElementById("heroVideo");
+  if(hv){
+    hv.style.opacity = "0";
+    hv.addEventListener("canplay", function(){ hv.style.transition="opacity .9s"; hv.style.opacity="1"; });
+    hv.addEventListener("error", function(){ if(hv.parentNode) hv.parentNode.removeChild(hv); }, true);
+  }
+
+  var nav  = document.getElementById("nav");
+  var rail = document.getElementById("rail");
+  var fill = rail ? rail.querySelector(".fill") : null;
+  var tip  = rail ? rail.querySelector(".tip") : null;
+  var cap  = rail ? rail.querySelector(".cap") : null;
+  var bar  = document.querySelector("#railbar i");
+  var stages = [
+    {at:0.00, name:"Cherry",   col:"#A32F2B"},
+    {at:0.28, name:"Pulped",   col:"#B4694A"},
+    {at:0.50, name:"Green",    col:"#9CAE8B"},
+    {at:0.72, name:"Roasting", col:"#6E6244"},
+    {at:0.88, name:"Roasted",  col:"#3A2A1E"}
+  ];
+  var lastStage = -1;
+
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
+
+    if(nav) nav.classList.toggle("solid", y > 40);
+
+    var h = window.innerHeight;
+    if(fill) fill.style.height = (p * h).toFixed(1) + "px";
+    if(tip)  tip.style.top = (p * h).toFixed(1) + "px";
+    if(bar)  bar.style.width = (p * 100).toFixed(1) + "%";
+
+    var idx = 0;
+    for(var i = 0; i < stages.length; i++){ if(p >= stages[i].at) idx = i; }
+    if(idx !== lastStage){
+      lastStage = idx;
+      if(tip) tip.style.background = stages[idx].col;
+      if(cap) cap.textContent = stages[idx].name;
+    }
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  window.addEventListener("resize", onScroll);
+  onScroll();
+
+  var items = document.querySelectorAll(".rv");
+  if(reduced || !("IntersectionObserver" in window)){
+    items.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold:0.12, rootMargin:"0px 0px -60px 0px"});
+    items.forEach(function(el){ io.observe(el); });
+  }
+
+  var bGo = document.getElementById("bGo");
+  if(bGo){
+    bGo.addEventListener("click", function(ev){
+      var g = document.getElementById("bGuests").value;
+      var d = document.getElementById("bDate").value;
+      var t = document.getElementById("bTime").value;
+      var err = document.getElementById("bErr");
+      if(!g || !d || !t){ ev.preventDefault(); err.classList.add("show"); return; }
+      err.classList.remove("show");
+    });
+    ["bGuests","bDate","bTime"].forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) el.addEventListener("change", function(){
+        document.getElementById("bErr").classList.remove("show");
+      });
+    });
+    var dt = document.getElementById("bDate");
+    if(dt) dt.min = new Date().toISOString().slice(0,10);
+  }
+
+  var form = document.getElementById("magnetForm");
+  if(form){
+    var email = document.getElementById("mEmail");
+    var err = document.getElementById("mErr");
+    email.addEventListener("input", function(){ err.classList.remove("show"); });
+    form.addEventListener("submit", function(ev){
+      ev.preventDefault();
+      var v = email.value.trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){ err.classList.add("show"); email.focus(); return; }
+      form.style.display = "none";
+      document.getElementById("magnetThanks").classList.add("show");
+    });
+  }
+
+  var igScriptState = 0;
+  function withInstagram(cb){
+    if(igScriptState === 2){ cb(); return; }
+    if(igScriptState === 0){
+      igScriptState = 1;
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.instagram.com/embed.js";
+      s.onload = function(){ igScriptState = 2; cb(); };
+      s.onerror = function(){ igScriptState = 3; };
+      document.body.appendChild(s);
+    } else {
+      var poll = setInterval(function(){
+        if(igScriptState === 2){ clearInterval(poll); cb(); }
+        if(igScriptState === 3){ clearInterval(poll); }
+      }, 120);
+    }
+  }
+
+  var reel = document.getElementById("reelTrail");
+  if(reel){
+    var loadReel = function(){
+      if(reel.dataset.loaded) return;
+      reel.dataset.loaded = "1";
+      var link = reel.getAttribute("data-permalink");
+      reel.classList.add("loaded");
+      reel.removeAttribute("role");
+      reel.removeAttribute("tabindex");
+      var bq = document.createElement("blockquote");
+      bq.className = "instagram-media";
+      bq.setAttribute("data-instgrm-permalink", link);
+      bq.setAttribute("data-instgrm-version", "14");
+      bq.setAttribute("data-instgrm-captioned", "");
+      bq.style.cssText = "background:#FFF;border:0;border-radius:3px;box-shadow:0 0 1px 0 rgba(0,0,0,.5),0 1px 10px 0 rgba(0,0,0,.15);margin:0;max-width:540px;min-width:300px;padding:0;width:100%;";
+      var fallback = document.createElement("p");
+      fallback.className = "reel-note";
+      fallback.innerHTML = 'If the reel does not appear, <a href="' + link + '" target="_blank" rel="noopener" style="color:var(--cherry)">open it on Instagram</a>.';
+      reel.innerHTML = "";
+      reel.appendChild(bq);
+      reel.appendChild(fallback);
+      withInstagram(function(){
+        if(window.instgrm && window.instgrm.Embeds) window.instgrm.Embeds.process();
+      });
+    };
+    reel.addEventListener("click", loadReel);
+    reel.addEventListener("keydown", function(e){
+      if(e.key === "Enter" || e.key === " "){ e.preventDefault(); loadReel(); }
+    });
+  }
+
+  var wv = document.getElementById("welcomeVid");
+  if(wv){
+    var open = function(){ window.open("https://www.instagram.com/tamborinemtcoffee/", "_blank", "noopener"); };
+    wv.addEventListener("click", open);
+    wv.addEventListener("keydown", function(e){
+      if(e.key === "Enter" || e.key === " "){ e.preventDefault(); open(); }
+    });
+  }
+})();
+</script>
+</body>
+</html>
